@@ -2,3 +2,5 @@
 *.abi
 *.wasm
 *.wast
+config.bat
+node_modules
